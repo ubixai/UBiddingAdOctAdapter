@@ -1,0 +1,6 @@
+framework module UBiddingAdOctAdapter {
+  umbrella header "UBiddingAdOctAdapter-umbrella.h"
+
+  export *
+  module * { export * }
+}

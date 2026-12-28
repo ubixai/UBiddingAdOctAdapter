@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'UBiddingAdOctAdapter'
-  s.version          = '2.6.11.26.0'
+  s.version          = '2.6.11.26.1'
   s.summary          = 'UBiX聚合Sass SDK Octopus Adapter'
   s.homepage         = 'https://www.ubixai.com/product/md'
   s.author           = { 'zhugq' => 'guoqiang.zhu@ubixai.com' }

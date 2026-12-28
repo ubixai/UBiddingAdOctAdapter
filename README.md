@@ -2,14 +2,14 @@
 
 UBidding 章鱼 Octopus Adapter。
 
-CocoaPods 版本是 `2.6.11.26.0`。Swift Package Manager 使用 tag `2.6.11-26-0`。不要选择 `2.6.11.26.0`，那个 tag 没有 `Package.swift`。
+CocoaPods 版本是 `2.6.11.26.1`。Swift Package Manager 使用 tag `2.6.11-26-1`。`2.6.11.26.1` 与 `2.6.11-26-1` 指向同一个包含 `Package.swift` 的提交。
 
 ### 使用 Swift Package Manager
 
 ```swift
 .package(
     url: "https://github.com/ubixai/UBiddingAdOctAdapter.git",
-    exact: "2.6.11-26-0"
+    exact: "2.6.11-26-1"
 )
 ```
 
